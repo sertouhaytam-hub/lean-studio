@@ -1,0 +1,57 @@
+name: Bug report
+description: Something in Lean Studio does not work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please do not include confidential project data or API keys.
+        Security problems should be reported privately; see SECURITY.md.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the Measure phase
+        2. Choose Capability (normal)
+        3. Set the spec limits and press Run
+        4. ...
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Tool or area
+      placeholder: e.g. Capability (normal), value stream map, AI agents, CSV import
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Firefox
+        - Safari
+        - Other
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: The release, or the commit you built from.
+  - type: textarea
+    id: data
+    attributes:
+      label: Sample data (optional)
+      description: A few rows of CSV that show the problem. Remove anything confidential.
+      render: text
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or error messages (optional)

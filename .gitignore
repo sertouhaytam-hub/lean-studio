@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output and TypeScript build info
+dist/
+*.tsbuildinfo
+
+# Local environment files (never commit API keys)
+*.local
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and test output
+*.log
+npm-debug.log*
+coverage/
+
+# Local AI assistant and browser automation files
+.claude/
+.playwright-mcp/

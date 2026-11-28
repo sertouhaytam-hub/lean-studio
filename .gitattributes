@@ -1,0 +1,14 @@
+# Store text with LF line endings in the repository, whatever the contributor's OS.
+* text=auto eol=lf
+
+# Binary assets: never touch line endings or show text diffs.
+*.png binary
+*.jpg binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+
+# Generated files: collapse their diffs in pull requests.
+package-lock.json linguist-generated=true
+THIRD_PARTY_LICENSES.md linguist-generated=true

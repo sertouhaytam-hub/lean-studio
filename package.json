@@ -1,0 +1,55 @@
+{
+  "name": "lean-studio",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Lean Six Sigma workspace for quality and industrial engineers: DMAIC statistics, interactive visual tools and AI phase agents, running entirely in the browser.",
+  "keywords": [
+    "lean",
+    "six-sigma",
+    "dmaic",
+    "statistics",
+    "spc",
+    "quality-engineering",
+    "industrial-engineering",
+    "react",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "Haytam Sertou",
+  "homepage": "https://github.com/sertouhaytam-hub/lean-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sertouhaytam-hub/lean-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sertouhaytam-hub/lean-studio/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -b",
+    "licenses": "node scripts/third-party-licenses.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.12.0",
+    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.4"
+  }
+}
