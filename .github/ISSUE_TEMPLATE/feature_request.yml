@@ -1,0 +1,34 @@
+name: Feature request
+description: Suggest a tool, a visual or an improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task or the problem in your improvement project, not only the solution you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help?
+      description: The tool, chart or change you would like, and where it belongs in DMAIC.
+    validations:
+      required: true
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Phase
+      options:
+        - Define
+        - Measure
+        - Analyze
+        - Improve
+        - Control
+        - Not phase-specific
+  - type: textarea
+    id: references
+    attributes:
+      label: References (optional)
+      description: The method, a textbook or standard, or another tool that does this well.

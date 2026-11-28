@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -84 458 458">
+  <title>Lean Studio</title>
+  <!-- The Lean Studio mark, redrawn from the logo: three rising blocks on a staircase. -->
+  <g fill="#0E1C3A">
+    <path d="M41.5 182.6 160.5 152.4V241.5H41.5Z" />
+    <path d="M188.5 111.9 314.5 79.9V183.5H188.5Z" />
+    <path d="M337.5 31.6 456.5 0.9V127.5H337.5Z" />
+  </g>
+  <path fill="#2F7670" d="M0.5 259.5H179.5V201.5H330.5V144.5H457.5V174.5H358.5V230.5H208.5V289.5H0.5Z" />
+</svg>
